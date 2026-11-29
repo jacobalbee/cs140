@@ -46,7 +46,7 @@ th, td {
     overflow-x: auto;
 }
 
-iframe {
+.youtube {
     display: block;
     width: 90%;
     height: auto;
