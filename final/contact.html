@@ -15,14 +15,43 @@
                 <li><a href="transcriptomics.html">Transcriptomics</a></li>
                 <li><a href="proteomics.html">Proteomics</a></li>
                 <li><a href="metabolomics.html">Metabolomics</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a class="current" href="contact.html">Contact</a></li>
             </ul>
         </nav>
-        <h1>Interested in Bioinformatics? Fill out the Form for More Information</h1>
+        <h1>Interested in Bioinformatics? Fill out the Form for More Information!</h1>
         </header>
         <main>
-            
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                    <br><br>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <br><br>
+                    <label for="phone">Phone:</label>
+                    <input type="tel" id="phone" name="phone" required>
+                    <br><br>
+                </fieldset>
+                <br><br>
+                <div class="questions">
+                    <label>I have questions about:</label>
+                    <label><input type="checkbox" name="topics" value="genomics"> Genomics</label>
+                    <label><input type="checkbox" name="topics" value="transcriptomics"> Transcriptomics</label>
+                    <label><input type="checkbox" name="topics" value="proteomics"> Proteomics</label>
+                    <label><input type="checkbox" name="topics" value="metabolomics"> Metabolomics</label>
+                    <label><input type="checkbox" name="topics" value="other"> Other</label>
+                </div>
+                <label for="message">Message:</label>
+                <br><br>
+                <textarea id="message" name="message"></textarea>
+                <br><br>
+                <label><input type="checkbox" id="contact" name="contact"> I agree to be contacted in regards to my inquiry.</label>
+                <br><br>
+                <input type="submit" value="Submit">
+            </form>
         </main>
+        <footer>&copy Jacob Albee 2026</footer>
     </body>
-
 </html>
