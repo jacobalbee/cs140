@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transcriptomics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="genomics.html">Genomics</a></li>
+                <li><a href="transcriptomics.html">Transcriptomics</a></li>
+                <li><a href="proteomics.html">Proteomics</a></li>
+                <li><a href="metabolomics.html">Metabolomics</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <h1>Transcriptomics: RNA-Based Bioinformatics</h1>    
+    </header>
+    <main>
+        <img src="transcriptomics-hero.svg" alt="Major tasks in transcriptomics">
+        <p>
+            Transcriptomics is the study of the complete set of RNA transcripts produced by an organism, tissue, or cell: its transcriptome. Major tasks in transcriptomics include identifying and quantifying RNA transcripts, comparing gene expression across biological conditions, and determining which biological functions and pathways are associated with those expression patterns.
+        </p>
+        <p>
+            Within the field of transcriptomics, the following tasks are especially common:
+        </p>
+        <ol>
+            <li>Read alignment and transcript reconstruction: Sequencing reads are mapped to a reference genome to determine which regions produced the RNA. Splice-aware alignment algorithms can map reads across exon junctions, where introns were removed during RNA processing. Transcript assembly methods then combine this evidence to reconstruct transcripts, including alternative splice forms.</li>
+            <li>Expression quantification: The abundance of each gene or transcript is estimated from the sequencing reads assigned to it. Normalization accounts for differences such as sequencing depth, allowing meaningful comparisons between samples.</li>
+            <li>Differential expression analysis: Statistical methods identify genes or transcripts whose RNA abundance differs between conditions, such as treated and untreated samples. These methods account for variation among biological replicates and estimate the magnitude of expression changes and their statistical significance.</li>
+            <li>Functional and pathway analysis: Expression results are compared with annotated gene sets from resources such as Gene Ontology, KEGG, and Reactome to identify associated biological functions and pathways. Pathway analysis asks whether the differentially expressed genes share functions.</li>    
+        </ol>
+        <div>
+            <h2>References</h2>
+            <ol>
+                <li><a href="https://academic.oup.com/nar/article/54/D1/D10/8322703">Matthew Thakur, Nicolas Bosc, Cath Brooksbank, Christina Ernst, Mallory A Freeberg, Kim T Gurwitz, Henning Hermjakob, David G Hulcoop, Maria J Martin, Ellen M McDonagh, Aziz Mithani, Noel M O’Boyle, David Ochoa, Thomas Payne, Yasset Perez-Riverol, Ugis Sarkans, Alexey Sokolov, Nicole Staudt, James D Stephenson, Eleni Tzampatzopoulou, Juan Antonio Vizcaíno, Barbara Zdrazil, Johanna McEntyre, EMBL’s European Bioinformatics Institute (EMBL-EBI) in 2025, Nucleic Acids Research, Volume 54, Issue D1, 6 January 2026, Pages D10–D19, https://doi.org/10.1093/nar/gkaf1078</a></li>
+            </ol>
+        </div>
+    </main>
+    <footer>&copy Jacob Albee 2026</footer>
+</body>
+</html>
