@@ -3,7 +3,11 @@ img {
 }
 
 .dna {
-    width: 90%;
+    width: 80%;
+}
+
+.formimg {
+    text-align: center;
 }
 
 figcaption {
