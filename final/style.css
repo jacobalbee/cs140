@@ -2,6 +2,11 @@ img {
     width: 100%;
 }
 
+figcaption {
+    text-align: center;
+    font-size: 8pt;
+}
+
 nav ul {
     display: flex;
     gap: 20px;
