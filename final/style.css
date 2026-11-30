@@ -27,6 +27,12 @@ nav{
     padding: 20px;
 }
 
+footer {
+    background-color: #162236;
+    padding: 20px;
+    text-align: center;
+}
+
 a{
     color: #22D3EE;
 }
